@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes: []
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 58e66e9ed03b6ca40aaf3fe09a4e4be1, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 3843d51e1aaa7a84b81afdbf5c15baf4, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d5f5799717564f743901a6864c26c890, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c482caf90a9f5804f8218ccfe4cf50a9, type: 2}
